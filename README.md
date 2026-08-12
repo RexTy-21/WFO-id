@@ -1,5 +1,3 @@
-# HRIS RFID (Laravel 10)
-
 WFO.id - HRIS & IoT Attendance System 🚀
 WFO.id adalah platform Human Resource Information System (HRIS) modern yang dirancang untuk mengintegrasikan manajemen SDM dengan perangkat keras Internet of Things (IoT). Sistem ini memfasilitasi komunikasi yang efisien antara admin dan karyawan, mulai dari absensi berbasis RFID hingga pengelolaan administrasi personal.
 
@@ -34,6 +32,8 @@ Database: MySQL
 Frontend: Blade Templates, Tailwind CSS / Custom CSS
 
 IoT Integration: Arduino / RFID Module
+
+
 ## Requirement
 
 - PHP >= 8.1
