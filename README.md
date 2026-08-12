@@ -1,8 +1,8 @@
-WFO.id - HRIS & IoT Attendance System 🚀
+# WFO.id - HRIS & IoT Attendance System 🚀
 WFO.id adalah platform Human Resource Information System (HRIS) modern yang dirancang untuk mengintegrasikan manajemen SDM dengan perangkat keras Internet of Things (IoT). Sistem ini memfasilitasi komunikasi yang efisien antara admin dan karyawan, mulai dari absensi berbasis RFID hingga pengelolaan administrasi personal.
 
-✨ Fitur Utama
-🏢 Untuk Admin
+## ✨ Fitur Utama
+### 🏢 Untuk Admin
 Dashboard Operasional: Ringkasan tren kehadiran, keterlambatan, total karyawan, dan rekapitulasi lembur secara real-time.
 
 Manajemen SDM: Pengelolaan data profil, status kepegawaian, dan tipe cuti perusahaan.
@@ -13,7 +13,7 @@ Approval System: Alur persetujuan untuk setiap pengajuan izin, sakit, cuti, dan 
 
 Payroll Management: Sistem perhitungan gaji yang terotomatisasi berdasarkan data kehadiran.
 
-👤 Untuk Karyawan (Employee Self-Service)
+### 👤 Untuk Karyawan (Employee Self-Service)
 Dashboard Karyawan: Ringkasan data personal dan status kehadiran terkini.
 
 Riwayat Absensi: Melihat log data absen masuk dan pulang secara detail.
@@ -24,7 +24,7 @@ Manajemen Lembur: Pengajuan penugasan lembur dan pemantauan jam kerja tambahan.
 
 Slip Gaji (Payslip): Akses mudah untuk mengunduh atau melihat rincian gaji bulanan.
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 Framework: Laravel (PHP)
 
 Database: MySQL
