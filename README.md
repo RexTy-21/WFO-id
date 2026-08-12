@@ -1,18 +1,39 @@
 # HRIS RFID (Laravel 10)
 
-Sistem HRIS sederhana untuk absensi RFID (ESP32 + RC522) dan payroll, dibangun dengan Laravel 10 + MySQL + Bootstrap 5.
+WFO.id - HRIS & IoT Attendance System 🚀
+WFO.id adalah platform Human Resource Information System (HRIS) modern yang dirancang untuk mengintegrasikan manajemen SDM dengan perangkat keras Internet of Things (IoT). Sistem ini memfasilitasi komunikasi yang efisien antara admin dan karyawan, mulai dari absensi berbasis RFID hingga pengelolaan administrasi personal.
 
-## Fitur Utama
+✨ Fitur Utama
+🏢 Untuk Admin
+Dashboard Operasional: Ringkasan tren kehadiran, keterlambatan, total karyawan, dan rekapitulasi lembur secara real-time.
 
-- Multi role: `admin` dan `employee`
-- Absensi RFID via REST API: ESP32 kirim UID ke endpoint Laravel
-- Monitoring scan RFID (log)
-- Cuti/Izin (pengajuan employee, approval admin)
-- Approval lembur (admin) dan tampilan lembur di portal employee
-- Payroll sederhana + slip gaji
-- Laporan + export Excel/PDF (admin)
-- Profil employee (edit telepon, alamat, foto; email readonly)
+Manajemen SDM: Pengelolaan data profil, status kepegawaian, dan tipe cuti perusahaan.
 
+Sistem Absensi IoT: Integrasi dengan perangkat keras (RFID/Arduino) untuk validasi absensi fisik yang akurat.
+
+Approval System: Alur persetujuan untuk setiap pengajuan izin, sakit, cuti, dan penugasan lembur.
+
+Payroll Management: Sistem perhitungan gaji yang terotomatisasi berdasarkan data kehadiran.
+
+👤 Untuk Karyawan (Employee Self-Service)
+Dashboard Karyawan: Ringkasan data personal dan status kehadiran terkini.
+
+Riwayat Absensi: Melihat log data absen masuk dan pulang secara detail.
+
+Pengajuan Mandiri: Form digital untuk pengajuan izin, sakit, dan cuti.
+
+Manajemen Lembur: Pengajuan penugasan lembur dan pemantauan jam kerja tambahan.
+
+Slip Gaji (Payslip): Akses mudah untuk mengunduh atau melihat rincian gaji bulanan.
+
+🛠️ Tech Stack
+Framework: Laravel (PHP)
+
+Database: MySQL
+
+Frontend: Blade Templates, Tailwind CSS / Custom CSS
+
+IoT Integration: Arduino / RFID Module
 ## Requirement
 
 - PHP >= 8.1
